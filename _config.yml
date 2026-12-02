@@ -9,7 +9,7 @@ last_name: Wu
 contact_note: >
   Email is the fastest way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Weidong Wu — PhD student in Biomedical Informatics at The Ohio State University,
+  Weidong Wu — PhD candidate in Biomedical Informatics at The Ohio State University,
   working on single-cell computational biology and deep learning for life science.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
