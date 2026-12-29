@@ -177,6 +177,8 @@ newsletter:
 # Collections
 # -----------------------------------------------------------------------------
 
+future: true # publish news items dated ahead of time
+
 collections:
   books:
     output: true
