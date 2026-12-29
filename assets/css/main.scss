@@ -53,3 +53,26 @@ html[data-theme="dark"] {
   --global-theme-color: #ff6f61;
   --global-hover-color: #ff6f61;
 }
+
+/* -----------------------------------------------------------------------------
+   "See all" links beside the homepage section headings (_layouts/about.liquid)
+   -------------------------------------------------------------------------- */
+
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 1rem;
+  margin-bottom: 0.5rem;
+
+  h2 {
+    margin-bottom: 0;
+  }
+
+  .see-all {
+    color: var(--global-theme-color);
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+}
